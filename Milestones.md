@@ -1,5 +1,4 @@
-Release Version 0.5
-Minimum Viable Product 
+# Release Version 0.5 (MVP)
 **Deadline:** May 26th
 * Display currently watched movies
 * Display previously watched movies
@@ -8,6 +7,6 @@ Minimum Viable Product
 * Using local storage
 * Unique links
 
-Official Release Version 1.0
+# Official Release Version 1.0
 **Deadline:** Pending
 * TBD
