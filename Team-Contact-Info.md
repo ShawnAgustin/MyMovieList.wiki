@@ -6,8 +6,8 @@
 
 ### Name: Johann Banta
 - Role: Designer
-- Contact: Pending
-- GitHub: Pending
+- Contact: johannbanta@gmail.com
+- Portfolio: https://yooohon.com/
 
 ### Name: Martin Magsombol
 - Role: Project Manager / DevOps Engineer
