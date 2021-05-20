@@ -16,5 +16,5 @@
 
 ### Name: Shawn Agustin
 - Role: Full-stack Engineer
-- Contact: Pending
+- Contact: shawnagustin97@gmail.com
 - GitHub: ShawnAgustin
