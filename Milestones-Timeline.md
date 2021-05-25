@@ -8,6 +8,12 @@
 * Using local storage
 * Unique links
 
+# Planning - Backend Grooming
+**Deadline:** May 28th
+* Discuss the System Architecture
+* Write out database schema
+* Plan out timeline for Version 1.0 release
+
 # Official Release Version 1.0
 **Deadline:** Pending
 * Expand system architecture, include a backend system.
